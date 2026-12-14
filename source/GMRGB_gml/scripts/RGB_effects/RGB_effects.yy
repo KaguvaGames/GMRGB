@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"RGB_effects",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"RGB_effects",
+  "parent":{
+    "name":"GMRGB",
+    "path":"folders/GMRGB.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

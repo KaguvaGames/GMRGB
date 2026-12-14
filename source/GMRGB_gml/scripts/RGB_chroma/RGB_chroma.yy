@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"RGB_chroma",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"RGB_chroma",
+  "parent":{
+    "name":"GMRGB",
+    "path":"folders/GMRGB.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

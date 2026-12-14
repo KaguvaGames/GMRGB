@@ -1,0 +1,39 @@
+[gml_api]
+module GMRGB;
+
+// GMRGB's native part. The library itself is GML (scripts RGB, RGB_openrgb, RGB_chroma...): OpenRGB and Razer Chroma
+// speak TCP and HTTP, which GML can do. Two things GML cannot do are here, for Windows, macOS and Linux:
+//
+//  - the crash guard: a second, tiny process that waits for the game to go away. When the game crashes or is killed it
+//    sends the bytes that give the lights back (one set of bytes per "slot"). On Windows it is gmrgb_guard.exe, next
+//    to GMRGB.dll; on macOS and Linux it is a forked child of the game.
+//  - Logitech (Windows): calls into LogitechLedEnginesWrapper.dll, which Logitech's licence does not let GMRGB ship.
+//    The game must bring the file and rgb_start must be told its path.
+//
+// Games don't call these functions: rgb_start / rgb_stop do.
+
+// Version of this library, for example "0.1.0"
+function rgb_native_version() : string;
+// What went wrong in the last call that returned false
+function rgb_native_last_error() : string;
+
+// Starts the guard process. True when it is running (also when it already was)
+function rgb_native_guard_start() : bool;
+// What the guard must send to host:port if the game disappears. slot is 0-3; size 0 empties the slot. host is
+// "localhost", an IPv4 address or a name
+function rgb_native_guard_set(slot : int32, host : string, port : int32, [type_hint = buffer] buffer, size : int32) : bool;
+// Ends the guard. send = true: it sends its bytes first, as if the game had crashed
+function rgb_native_guard_stop(send : bool);
+function rgb_native_guard_running() : bool;
+
+// Loads Logitech's DLL from path and finds its functions. False outside Windows, or when a function is missing
+function rgb_native_logitech_load(path : string) : bool;
+function rgb_native_logitech_init(name : string) : bool;
+// Chooses the devices the next calls apply to: 1 = one colour only, 2 = RGB, 4 = per-key RGB (added together)
+function rgb_native_logitech_target(devices : int32) : bool;
+// Every light of the chosen devices; percentages, 0-100
+function rgb_native_logitech_lighting(red : int32, green : int32, blue : int32) : bool;
+// One key, by Logitech's LogiLed::KeyName number
+function rgb_native_logitech_key(key : int32, red : int32, green : int32, blue : int32) : bool;
+// Gives the lights back (LogiLedShutdown) and lets go of the DLL
+function rgb_native_logitech_shutdown();
