@@ -119,6 +119,11 @@ can't do is outlive the game or call a DLL that may not be there, and that is al
 The demo's font is Noto Sans Bold, Copyright 2015 Google LLC, under the [SIL Open Font License 1.1](https://openfontlicense.org).
 OpenRGB, Razer, Chroma, Logitech and G HUB are names of their owners, who have nothing to do with GMRGB.
 
+## Support
+
+GMRGB is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 GMRGB: free to use, also in games you sell. Your game's credits must say "Uses GMRGB by Kaguva Games". See [LICENSE](LICENSE).
