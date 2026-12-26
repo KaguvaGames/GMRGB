@@ -26,6 +26,19 @@ itself at the end of the game. With no lights at all, every function still works
 - [docs/API.md](docs/API.md): every function
 - [docs/HARDWARE_TEST.md](docs/HARDWARE_TEST.md): how to check it with real lights
 
+## When to use it
+
+**A good choice for:**
+
+- Health, cooldowns and hits shown on the player's RGB keyboard, mouse and other lights.
+- Many brands through the free OpenRGB program, on Windows, Mac and Linux, with the player's lights given back afterwards.
+
+**Better with something else:**
+
+- Information every player needs: draw it on the screen, because most lights need another program running on the computer.
+- The light on a game controller: GMSDLGamepad sets it, with no lighting program.
+- Games you sell with Razer lights on: read Razer's terms first. We tested with pretend servers only, never with real lights.
+
 ## Install
 
 Import from `source/GMRGB_gml`: the extensions `ExtensionCore` and `GMRGB`, the scripts `ExtensionCore_api`, `ExtensionCore_exports`,
