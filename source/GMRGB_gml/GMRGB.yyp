@@ -17,6 +17,7 @@
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"notosans_bold.ttf","CopyToMask":-1,"filePath":"datafiles","name":"notosans_bold.ttf","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":"notosans_bold_ofl.txt","CopyToMask":-1,"filePath":"datafiles","name":"notosans_bold_ofl.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
   ],
   "isEcma":false,
   "LibraryEmitters":[],

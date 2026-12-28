@@ -67,7 +67,7 @@ ours = [res("ExtensionCore", "extensions"), res("GMRGB", "extensions")] + [res(n
 ours += [res(n, "objects") for n in OBJECTS] + [res("rm_rgb_demo", "rooms")]
 t = re.sub(r'  "resources":\[\n.*?\n  \],', lambda m: '  "resources":[\n' + "".join(ours) + "  ],", t, flags=re.S)
 t = re.sub(r'"RoomOrderNodes":\[.*?\n  \],', '"RoomOrderNodes":[\n    {"roomId":{"name":"rm_rgb_demo","path":"rooms/rm_rgb_demo/rm_rgb_demo.yy",},},\n  ],', t, flags=re.S)
-inc = '"IncludedFiles":[\n    {"$GMIncludedFile":"","%Name":"notosans_bold.ttf","CopyToMask":-1,"filePath":"datafiles","name":"notosans_bold.ttf","resourceType":"GMIncludedFile","resourceVersion":"2.0",},\n  ],'
+inc = '"IncludedFiles":[\n    {"$GMIncludedFile":"","%Name":"notosans_bold.ttf","CopyToMask":-1,"filePath":"datafiles","name":"notosans_bold.ttf","resourceType":"GMIncludedFile","resourceVersion":"2.0",},\n    {"$GMIncludedFile":"","%Name":"notosans_bold_ofl.txt","CopyToMask":-1,"filePath":"datafiles","name":"notosans_bold_ofl.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},\n  ],'
 t = re.sub(r'"IncludedFiles":\[.*?\],', lambda m: inc, t, count=1, flags=re.S)
 assert "asio" not in t.lower(), re.findall(r".*asio.*", t, flags=re.I)[:5]
 write("GMRGB.yyp", t)

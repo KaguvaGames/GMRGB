@@ -129,7 +129,7 @@ menu wave. It touches no real light until **Use my real lights** is pressed.
 OpenRGB and Chroma are GML because both are small text or binary protocols over TCP: one version for three systems, with nothing to build. What GML
 can't do is outlive the game or call a DLL that may not be there, and that is all the native part does.
 
-The demo's font is Noto Sans Bold, Copyright 2015 Google LLC, under the [SIL Open Font License 1.1](https://openfontlicense.org).
+The demo's font is Noto Sans Bold, Copyright 2015 Google LLC, under the [SIL Open Font License 1.1](source/GMRGB_gml/datafiles/notosans_bold_ofl.txt).
 OpenRGB, Razer, Chroma, Logitech and G HUB are names of their owners, who have nothing to do with GMRGB.
 
 ## Support
