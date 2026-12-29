@@ -134,9 +134,9 @@ OpenRGB, Razer, Chroma, Logitech and G HUB are names of their owners, who have n
 
 ## Support
 
-GMRGB is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMRGB is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-GMRGB: free to use, also in games you sell. Your game's credits must say "Uses GMRGB by Kaguva Games". See [LICENSE](LICENSE).
+GMRGB: free to use, also in games you sell. Your game's credits must say "Uses GMRGB by Kaguva". See [LICENSE](LICENSE).
